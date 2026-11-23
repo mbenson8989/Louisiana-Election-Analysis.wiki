@@ -8,6 +8,8 @@
 ## What this is
 A parish-by-parish reverse-factoring of the Louisiana **U.S. Senate** races of 2022 and 2026 (unofficial) across all 64 parishes. For each parish we compare the Democratic share of **ballots cast** with the Democratic share of **registered voters**, then ask how much of the 2022→2026 change in Democratic vote share is explained by the change in Democratic registration share, and what is left over (the residual).
 
+**New: [Resources](Resources)** — graphics of the ten parishes with the largest anomalous Democratic surge, and a short Guarantee Clause explainer.
+
 ## Headline numbers (statewide)
 | | 2022 U.S. Senate | 2026 U.S. Senate (UNOFFICIAL) |
 |---|---|---|
@@ -36,6 +38,7 @@ Every parish lost Democratic registration share (0 of 64 gained) and every paris
 3. [Locked-Louisiana-Formula](Locked-Louisiana-Formula): statewide fitted equation
 4. [Floor-and-Ceiling](Floor-and-Ceiling): floor and ceiling parishes
 5. [Graphs](Graphs)
+6. [Resources](Resources): ten-parish anomalous-surge graphics and the Guarantee Clause
 
 ## Related
 * Cedar County audit (Nebraska): https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit
